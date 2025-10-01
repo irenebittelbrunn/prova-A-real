@@ -1,0 +1,17 @@
+<meta charset="UTF-8">
+<script>
+    let idades = [15, 17, 19, 52, 14, 25];
+
+    let idadeUsuario = Number(prompt("Digite a sua idade:"));
+    idades.push(idadeUsuario);
+
+    let maioresDeIdade = [];
+
+    for (let idade of idades) {
+        if (idade >= 18) {
+            maioresDeIdade.push(idade);
+        }
+    }
+
+    document.write("Idades maiores ou iguais a 18: " + maioresDeIdade);
+</script>

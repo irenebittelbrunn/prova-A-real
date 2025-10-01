@@ -1,0 +1,15 @@
+<meta charset="UTF-8">
+<script>
+    let listaDeCompras = ['pão', 'queijo', 'leite', 'suco'];
+    const itensDisponiveis = ['maçã', 'pão', 'leite', 'manteiga', 'café'];
+
+    let itensEncontrados = [];
+
+    for (let item of listaDeCompras) {
+        if (itensDisponiveis.includes(item)) {
+            itensEncontrados.push(item);
+        }
+    }
+
+    document.write("Itens que você conseguirá comprar: " + itensEncontrados);
+</script>

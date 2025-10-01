@@ -1,0 +1,17 @@
+<meta charset="UTF-8">
+<script>
+    let nomes = ["Ana", "Carlos", "Beatriz", "Ivo", "Fernanda", "Eder"];
+
+    let novoNome = prompt("Digite um novo nome para adicionar ao array:");
+    nomes.push(novoNome);
+
+    let contadorCurtos = 0;
+
+    for (let nome of nomes) {
+        if (nome.length < 5) {
+            contadorCurtos++;
+        }
+    }
+
+    document.write("Quantidade de nomes curtos (menos de 5 caracteres): " + contadorCurtos);
+</script>
